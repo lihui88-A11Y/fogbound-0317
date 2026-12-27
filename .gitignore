@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.apk
+*.jks
+*.keystore
+*.idsig
+*.log
+.DS_Store
+.playwright/
+.android/
+**/build/
+**/.gradle/
+**/local.properties
